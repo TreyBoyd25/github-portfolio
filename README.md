@@ -26,8 +26,9 @@ My journey in computer science has led me to develop a passion for cybersecurity
 
 ## Projects
 - 01 - vulnerability-scanner
-- Detection Lab
-- SOC Automation Project
+- [01 - vulnerability-scanner](README.md)
+<!-- - Detection Lab
+- SOC Automation Project -->
 
 ## Tools
 [Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
