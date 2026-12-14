@@ -1,5 +1,5 @@
-# Hello, I'm Milton Boyd
-(preferred name is Trey)
+# Hello, I'm Milton Boyd (preferred name is Trey)
+
 
 <a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
