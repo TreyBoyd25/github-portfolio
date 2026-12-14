@@ -26,7 +26,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 
 ## Projects
 - 01 - vulnerability-scanner
-- [Vulnerability Scanner Test](vulnerability-scanner/Test)
+- [Vulnerability Scanner Test](01%20-%20vulnerability-scanner/Test)
 <!-- - Detection Lab
 - SOC Automation Project -->
 
